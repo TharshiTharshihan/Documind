@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+psycopg[binary]
+pgvector
+numpy
+google-genai
+langchain
+langchain-google-genai
+langchain-text-splitters
+pypdf
+python-docx
+pytest
+httpx
+truststore
